@@ -1,0 +1,6 @@
+# Local cache
+/[Cc]ache
+metacache
+
+# Logs
+/[Ll]ogs
