@@ -1,0 +1,152 @@
+{
+    "formatVersion": 1,
+    "name": "Java 21",
+    "releaseTime": "2026-10-22T08:58:06+00:00",
+    "runtimes": [
+        {
+            "checksum": {
+                "hash": "475a63d02155bf8b4906be25519e16af6fc66775",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:06:29+00:00",
+            "runtimeOS": "linux-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/475a63d02155bf8b4906be25519e16af6fc66775/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 21,
+                "minor": 0,
+                "name": "21.0.13.1-1",
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "ab569201f20cd84beb4f81c1e2e642e61e45639b",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:50:02+00:00",
+            "runtimeOS": "mac-os-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/ab569201f20cd84beb4f81c1e2e642e61e45639b/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 21,
+                "minor": 0,
+                "name": "21.0.13.1-1",
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "f5dc2b849c04bc79319dcc8a71532399805b0b34",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:51:29+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/f5dc2b849c04bc79319dcc8a71532399805b0b34/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 21,
+                "minor": 0,
+                "name": "21.0.13.1-1",
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "17bfd8d3dc3438919fea834979af3facf85ca143",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:09:46+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/17bfd8d3dc3438919fea834979af3facf85ca143/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 21,
+                "minor": 0,
+                "name": "21.0.13.1-1",
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "24da0f69072f1c2a97918923d89e78ff75e0d6d6",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:10:47+00:00",
+            "runtimeOS": "windows-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/24da0f69072f1c2a97918923d89e78ff75e0d6d6/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 21,
+                "minor": 0,
+                "name": "21.0.13.1-1",
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "b1734db7ade49c3f6acc6ae06233b8c2dd90e3e2f00f67000ae1c972aaa64d8c",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T08:58:06+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 21,
+                "minor": 0,
+                "security": 13
+            }
+        },
+        {
+            "checksum": {
+                "hash": "40c66736338abeb8b633d50036e5f83e3a3f55654723f31589fa09c081eec118",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-delta",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T08:58:06+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jre_riscv64_linux_hotspot_21.0.13_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 21,
+                "minor": 0,
+                "security": 13
+            }
+        }
+    ],
+    "uid": "net.minecraft.java",
+    "version": "java21"
+}
