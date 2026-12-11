@@ -1,0 +1,32 @@
+{
+    "accounts": [
+        {
+            "active": true,
+            "entitlement": {
+                "canPlayMinecraft": true,
+                "ownsMinecraft": true
+            },
+            "profile": {
+                "capes": [
+                ],
+                "id": "74071a9b821d323093d92b07b16d1843",
+                "name": "ToiBiGay",
+                "skin": {
+                    "id": "",
+                    "url": "",
+                    "variant": ""
+                }
+            },
+            "type": "Offline",
+            "ygg": {
+                "extra": {
+                    "clientToken": "cfa8415f0f3048e2b26deff0f8ff758a",
+                    "userName": "ToiBiGay"
+                },
+                "iat": 1796956472,
+                "token": "0"
+            }
+        }
+    ],
+    "formatVersion": 3
+}
