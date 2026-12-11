@@ -4,3 +4,17 @@ metacache
 
 # Logs
 /[Ll]ogs
+
+# Vanilla instances #.##.##
+/[Ii]nstances/[0-9].[0-9]/
+/[Ii]nstances/[0-9].[0-9][0-9]/
+/[Ii]nstances/[0-9].[0-9].[0-9]/
+/[Ii]nstances/[0-9].[0-9][0-9].[0-9]/
+/[Ii]nstances/[0-9].[0-9][0-9].[0-9][0-9]/
+# Vanilla instances ##.##.##
+/[Ii]nstances/[0-9][0-9].[0-9]/
+/[Ii]nstances/[0-9][0-9].[0-9][0-9]/
+/[Ii]nstances/[0-9][0-9].[0-9].[0-9]/
+/[Ii]nstances/[0-9][0-9].[0-9].[0-9][0-9]/
+/[Ii]nstances/[0-9][0-9].[0-9][0-9].[0-9]/
+/[Ii]nstances/[0-9][0-9].[0-9][0-9].[0-9][0-9]/
