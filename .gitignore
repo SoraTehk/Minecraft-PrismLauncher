@@ -1,0 +1,32 @@
+# Per-player stats and skins
+/playtime.cfg
+/skins/
+
+# Caches and logs
+/cache/
+/metacache
+/logs/
+/mods/
+/instgroups.json
+/instances/.tmp/
+
+# Forge's server installer leaves its intermediate files (the vanilla server bundle, -slim, -unpacked, -mappings) next
+# to the two the server runs from, the -srg and -extra jars (see README.md, Server)
+/libraries/net/minecraft/server/**
+!/libraries/net/minecraft/server/**/
+!/libraries/net/minecraft/server/*/server-*-srg.jar
+!/libraries/net/minecraft/server/*/server-*-extra.jar
+
+# Vanilla instances
+/instances/[0-9].[0-9]/
+/instances/[0-9].[0-9][0-9]/
+/instances/[0-9].[0-9].[0-9]/
+/instances/[0-9].[0-9][0-9].[0-9]/
+/instances/[0-9].[0-9][0-9].[0-9][0-9]/
+
+/instances/[0-9][0-9].[0-9]/
+/instances/[0-9][0-9].[0-9][0-9]/
+/instances/[0-9][0-9].[0-9].[0-9]/
+/instances/[0-9][0-9].[0-9].[0-9][0-9]/
+/instances/[0-9][0-9].[0-9][0-9].[0-9]/
+/instances/[0-9][0-9].[0-9][0-9].[0-9][0-9]/
