@@ -1,0 +1,152 @@
+{
+    "formatVersion": 1,
+    "name": "Java 25",
+    "releaseTime": "2026-10-22T08:58:07+00:00",
+    "runtimes": [
+        {
+            "checksum": {
+                "hash": "1542ae0944a9b62cf4333cb1b70df183f8296953",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T11:46:39+00:00",
+            "runtimeOS": "linux-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/1542ae0944a9b62cf4333cb1b70df183f8296953/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 25,
+                "minor": 0,
+                "name": "25.0.5.1-1",
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "fdbe6928a1424383da964f780f55b8585e39ecad",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:32:13+00:00",
+            "runtimeOS": "mac-os-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/fdbe6928a1424383da964f780f55b8585e39ecad/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 25,
+                "minor": 0,
+                "name": "25.0.5.1-1",
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "301755f826e8af5019e57e3b64d153b663974026",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:32:46+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/301755f826e8af5019e57e3b64d153b663974026/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 25,
+                "minor": 0,
+                "name": "25.0.5.1-1",
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "f2d67b7ee2979a99a7310a9fb262dfb915931b14",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T11:51:50+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/f2d67b7ee2979a99a7310a9fb262dfb915931b14/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 25,
+                "minor": 0,
+                "name": "25.0.5.1-1",
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "d441e0e6d05f3cb87d3c522fa257734ea3c4260c",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T11:53:57+00:00",
+            "runtimeOS": "windows-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/d441e0e6d05f3cb87d3c522fa257734ea3c4260c/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 25,
+                "minor": 0,
+                "name": "25.0.5.1-1",
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "963931723891302ebb2687178532c3d793d71e2577cd058061c7efb396140a86",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T08:18:33+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_aarch64_linux_hotspot_25.0.5_8.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 8,
+                "major": 25,
+                "minor": 0,
+                "security": 5
+            }
+        },
+        {
+            "checksum": {
+                "hash": "224c72d235b0b9ae49e642ae75ade8d8ed69ff693b9ae2fa7cef8e0e48760289",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-epsilon",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T08:18:33+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5%2B8/OpenJDK25U-jre_riscv64_linux_hotspot_25.0.5_8.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 8,
+                "major": 25,
+                "minor": 0,
+                "security": 5
+            }
+        }
+    ],
+    "uid": "net.minecraft.java",
+    "version": "java25"
+}

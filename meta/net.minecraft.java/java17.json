@@ -1,0 +1,730 @@
+{
+    "formatVersion": 1,
+    "name": "Java 17",
+    "releaseTime": "2021-11-15T14:19:45+00:00",
+    "runtimes": [
+        {
+            "checksum": {
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:23:19+00:00",
+            "runtimeOS": "linux-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:19:35+00:00",
+            "runtimeOS": "linux-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:14:34+00:00",
+            "runtimeOS": "linux-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/ba07d8efd2d3dea55def38d6d3baacfa9ce55fd0/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-13T10:42:10+00:00",
+            "runtimeOS": "linux-x86",
+            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
+            "vendor": "azul",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-13T10:42:10+00:00",
+            "runtimeOS": "linux-x86",
+            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
+            "vendor": "azul",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-13T10:42:10+00:00",
+            "runtimeOS": "linux-x86",
+            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
+            "vendor": "azul",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "b97df87cda091286ecfed13521733a94cbb4f95995b68e1a0265e1a30e767f76",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-13T10:42:10+00:00",
+            "runtimeOS": "linux-x86",
+            "url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-linux_i686.zip",
+            "vendor": "azul",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:55:46+00:00",
+            "runtimeOS": "mac-os-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:54:53+00:00",
+            "runtimeOS": "mac-os-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "d66ee8db7a3eca9896de6d1faf3e886a84c42862",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:53:18+00:00",
+            "runtimeOS": "mac-os-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/d66ee8db7a3eca9896de6d1faf3e886a84c42862/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-alpha",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:54:19+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "3f1400d21cf0e5c4ab38e9c884f27101e3dff916",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T15:52:44+00:00",
+            "runtimeOS": "mac-os-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/3f1400d21cf0e5c4ab38e9c884f27101e3dff916/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-alpha",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:21:57+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "00acaddd02e7d3799bacabb5e2480929983d20fd",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:17:41+00:00",
+            "runtimeOS": "windows-arm64",
+            "url": "https://piston-meta.mojang.com/v1/packages/00acaddd02e7d3799bacabb5e2480929983d20fd/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:24:50+00:00",
+            "runtimeOS": "windows-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:22:29+00:00",
+            "runtimeOS": "windows-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "5d9c7ff216ad4caeb0da99fb306bc0195d594b6a",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-11-30T12:18:23+00:00",
+            "runtimeOS": "windows-x64",
+            "url": "https://piston-meta.mojang.com/v1/packages/5d9c7ff216ad4caeb0da99fb306bc0195d594b6a/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "buildstr": "1",
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.21.1-1",
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "3c18a05bbeca36894e6f73b9f33ab81df1067437",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-beta",
+            "packageType": "jre",
+            "releaseTime": "2021-11-15T14:19:45+00:00",
+            "runtimeOS": "windows-x86",
+            "url": "https://piston-meta.mojang.com/v1/packages/3c18a05bbeca36894e6f73b9f33ab81df1067437/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 12,
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.1.12.1",
+                "security": 1
+            }
+        },
+        {
+            "checksum": {
+                "hash": "5c9039c8f794a07a213b91fee846ed7376017731",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma",
+            "packageType": "jre",
+            "releaseTime": "2023-09-15T08:26:28+00:00",
+            "runtimeOS": "windows-x86",
+            "url": "https://piston-meta.mojang.com/v1/packages/5c9039c8f794a07a213b91fee846ed7376017731/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.8.1",
+                "security": 8
+            }
+        },
+        {
+            "checksum": {
+                "hash": "5c9039c8f794a07a213b91fee846ed7376017731",
+                "type": "sha1"
+            },
+            "downloadType": "manifest",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2023-09-06T12:10:08+00:00",
+            "runtimeOS": "windows-x86",
+            "url": "https://piston-meta.mojang.com/v1/packages/5c9039c8f794a07a213b91fee846ed7376017731/manifest.json",
+            "vendor": "mojang",
+            "version": {
+                "build": 1,
+                "major": 17,
+                "minor": 0,
+                "name": "17.0.8.1",
+                "security": 8
+            }
+        },
+        {
+            "checksum": {
+                "hash": "a1f61c0a9a76af31e6954f93ba329650ce16e556d0508227a50c6203ff012357",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm32",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_arm_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "a1f61c0a9a76af31e6954f93ba329650ce16e556d0508227a50c6203ff012357",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm32",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_arm_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "a1f61c0a9a76af31e6954f93ba329650ce16e556d0508227a50c6203ff012357",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm32",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_arm_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "a1f61c0a9a76af31e6954f93ba329650ce16e556d0508227a50c6203ff012357",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm32",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_arm_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "1114f09d6174f54270c3117410b5e4022b43ebc0b43b751af08b927c55ed7bb5",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_aarch64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "1114f09d6174f54270c3117410b5e4022b43ebc0b43b751af08b927c55ed7bb5",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_aarch64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "1114f09d6174f54270c3117410b5e4022b43ebc0b43b751af08b927c55ed7bb5",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_aarch64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "1114f09d6174f54270c3117410b5e4022b43ebc0b43b751af08b927c55ed7bb5",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-arm64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_aarch64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        },
+        {
+            "checksum": {
+                "hash": "106afdb1779c2187312717f76d116b6920b96bf8acf8c4b9055655cd7d01415a",
+                "type": "sha256"
+            },
+            "downloadType": "archive",
+            "name": "java-runtime-gamma-snapshot",
+            "packageType": "jre",
+            "releaseTime": "2026-10-22T17:28:09+00:00",
+            "runtimeOS": "linux-riscv64",
+            "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21%2B9/OpenJDK17U-jre_riscv64_linux_hotspot_17.0.21_9.tar.gz",
+            "vendor": "eclipse",
+            "version": {
+                "build": 9,
+                "major": 17,
+                "minor": 0,
+                "security": 21
+            }
+        }
+    ],
+    "uid": "net.minecraft.java",
+    "version": "java17"
+}

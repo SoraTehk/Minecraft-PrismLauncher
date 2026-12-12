@@ -1,0 +1,85 @@
+{
+    "formatVersion": 1,
+    "name": "Java Runtimes",
+    "uid": "net.adoptium.java",
+    "versions": [
+        {
+            "recommended": false,
+            "releaseTime": "2026-09-21T10:22:53+00:00",
+            "sha256": "b0758320984b3d34453dfc7626227191dfdc4d83557ce399f132767cc79bd13b",
+            "version": "java27"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2026-03-23T19:32:48+00:00",
+            "sha256": "fc7026371f61301597a7b7dc1e7dbdf2368d8d1a92f19882c532f349ec77b1dc",
+            "version": "java26"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2025-09-17T11:42:50+00:00",
+            "sha256": "c1fa1f419e2568f8af07674e62f29f76d6c55636aa200c278eeb1aec6383352b",
+            "version": "java25"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2025-03-20T09:06:52+00:00",
+            "sha256": "7dc6c44e223d7206d6d5953703cb173c812dbf9359783a9ebff58a6f60fe3428",
+            "version": "java24"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2024-09-18T09:58:40+00:00",
+            "sha256": "7c6edfe2c12db8bcca6c959df9d5cec2266622003cbeea386f04026bd1f7f482",
+            "version": "java23"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2024-03-20T16:22:57+00:00",
+            "sha256": "3b2baab9340371adb2cd9dadcfaf6e41ac020bee52b52b9f4c734c3d0e3b9197",
+            "version": "java22"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2023-10-10T13:55:52+00:00",
+            "sha256": "04939e9edbfd15f756326b87ef77cc26f68fd1449d88ac897385d9447ca88d07",
+            "version": "java21"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2023-03-23T10:01:40+00:00",
+            "sha256": "6839cc00c88071cb49f4056e9f856c8df32e1836189235d9557e4e59fdf165ae",
+            "version": "java20"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2022-09-26T10:24:28+00:00",
+            "sha256": "3ef5c5f978102093bebff7a68043be8f849bad7ebb5996b07b5a597a265821f5",
+            "version": "java19"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2022-04-22T15:09:06+00:00",
+            "sha256": "f68a79eb5aeea07f9399a057fcc6d1691912c7a0a18618c1036cf8ed3123d52a",
+            "version": "java18"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2021-10-27T13:36:51+00:00",
+            "sha256": "0ea1e13133c2384855f28b5cc6d670d3c58e5f8c1a1d79aaf45d3a550f3cebc4",
+            "version": "java17"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2021-08-01T13:49:49+00:00",
+            "sha256": "ad46b93455d1a6489493766d31cf2a7ef020175a6416232e389e5fad1db69660",
+            "version": "java11"
+        },
+        {
+            "recommended": false,
+            "releaseTime": "2021-07-29T19:22:38+00:00",
+            "sha256": "10d4d9c2943fbed48bcb60fa497fd75bca134cbdd81fab66057f17de9263f388",
+            "version": "java8"
+        }
+    ]
+}
