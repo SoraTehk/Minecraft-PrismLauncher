@@ -1,0 +1,4 @@
+[submodule "instances/CABIN"]
+	path = instances/CABIN
+	url = https://github.com/SoraTehk/Minecraft-CABIN.git
+	ignore = all
